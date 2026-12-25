@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Environmental variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+.vscode/
